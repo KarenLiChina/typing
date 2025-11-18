@@ -8,7 +8,7 @@ pygame.init()
 # 游戏窗口设置
 WIDTH, HEIGHT = 800, 600
 screen = pygame.display.set_mode((WIDTH, HEIGHT))
-pygame.display.set_caption("打字游戏 - 设置版")
+pygame.display.set_caption("打字游戏")
 
 # 颜色定义
 WHITE = (255, 255, 255)
